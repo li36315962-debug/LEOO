@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>金門三日遊 ‧ 專屬隨身行程表</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        fuji: {
+                            DEFAULT: '#3B7AAE',
+                            light: '#EBF2FA',
+                            dark: '#2A5B84'
+                        },
+                        warmgray: {
+                            50: '#FAFAFA',
+                            100: '#F5F5F7',
+                            200: '#EBEBEF',
+                            600: '#76767A',
+                            800: '#2C2C2E'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans TC', 'sans-serif'],
+                        nunito: ['Nunito', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FAFAFA;
+            background-image: radial-gradient(#3B7AAE 1px, transparent 1px);
+            background-size: 24px 24px;
+            background-opacity: 0.15;
+            font-family: 'Noto Sans TC', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .card-shadow {
+            box-shadow: 0 8px 24px rgba(59, 122, 174, 0.06);
+        }
+        .active-nav {
+            color: #3B7AAE !important;
+            transform: translateY(-4px);
+        }
+        .active-nav i {
+            background-color: #EBF2FA;
+            color: #3B7AAE;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="pb-32 font-sans text-warmgray-800 antialiased">
+
+    <!-- Top Header Banner -->
+    <div class="relative overflow-hidden bg-fuji px-6 pt-8 pb-16 text-white rounded-b-[2.5rem] shadow-lg">
+        <div class="absolute -right-10 -top-10 w-40 h-40 bg-white opacity-10 rounded-full"></div>
+        <div class="absolute -left-12 bottom-2 w-32 h-32 bg-fuji-light opacity-10 rounded-full"></div>
+        
+        <div class="flex items-center justify-between mb-4">
+            <span class="bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-medium tracking-wider font-nunito">✨ KINMEN TRIP</span>
+            <span class="text-xs bg-white text-fuji font-bold px-2.5 py-0.5 rounded-full shadow-sm">3 DAYS</span>
+        </div>
+        <h1 class="text-2xl font-bold tracking-tight mb-1">金門初夏古風之旅</h1>
+        <p class="text-white/80 text-xs flex items-center gap-1.5 font-nunito">
+            <i class="fa-solid fa-calendar-days text-white/90"></i> 06/27 (六) - 06/29 (一)
+        </p>
+        
+        <!-- Summary Stats Grid -->
+        <div class="grid grid-cols-4 gap-2 mt-6 text-center text-warmgray-800">
+            <div class="bg-white/95 p-2 rounded-2xl shadow-sm">
+                <p class="text-[10px] text-warmgray-600 font-medium">總景點</p>
+                <p class="text-base font-bold text-fuji font-nunito">7<span class="text-xs font-normal text-warmgray-600 ml-0.5">處</span></p>
+            </div>
+            <div class="bg-white/95 p-2 rounded-2xl shadow-sm">
+                <p class="text-[10px] text-warmgray-600 font-medium">美食探店</p>
+                <p class="text-base font-bold text-fuji font-nunito">11<span class="text-xs font-normal text-warmgray-600 ml-0.5">間</span></p>
+            </div>
+            <div class="bg-white/95 p-2 rounded-2xl shadow-sm">
+                <p class="text-[10px] text-warmgray-600 font-medium">交通方式</p>
+                <p class="text-xs font-bold text-fuji pt-1">飛機+自駕</p>
+            </div>
+            <div class="bg-white/95 p-2 rounded-2xl shadow-sm">
+                <p class="text-[10px] text-warmgray-600 font-medium">下榻旅宿</p>
+                <p class="text-xs font-bold text-fuji pt-1 truncate">海福商旅</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="max-w-md mx-auto px-4 -mt-6 relative z-10">
+        
+        <!-- ================= DAY 1 ================= -->
+        <section id="day1" class="day-section mb-10">
+            <div class="flex items-center gap-3 mb-4 pl-2">
+                <div class="w-10 h-10 rounded-2xl bg-fuji text-white flex flex-col items-center justify-center shadow-md">
+                    <span class="text-[10px] font-bold font-nunito uppercase tracking-tighter leading-none pt-1">DAY</span>
+                    <span class="text-base font-extrabold font-nunito leading-tight">1</span>
+                </div>
+                <div>
+                    <h2 class="text-base font-bold text-warmgray-800">06/27 (星期六) ‧ 前往大小金門</h2>
+                    <p class="text-xs text-warmgray-600">啟程戰地風情與閩南聚落</p>
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <!-- B7-8955 啟程 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-fuji/10 text-fuji text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-plane text-[9px]"></i> 交通
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">07:50</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">立榮航空 B7-8955 啟程</h3>
+                            <p class="text-xs text-warmgray-600 mt-1 flex items-center gap-1">
+                                <span>RMQ 台中清泉崗</span> <i class="fa-solid fa-arrow-right text-[10px] text-fuji"></i> <span>KNH 金門尚義</span>
+                            </p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">飛機即將降落前，靠窗座位可俯瞰整片紅磚聚落與海面軌條砦，是絕佳鳥瞰鏡頭！</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">抵達金門尚義機場後臨櫃取車。機場附設大型戶外停車場，前30分鐘免費。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 喬安牧場 午餐 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-emerald-50 text-emerald-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-utensils text-[9px]"></i> 食物
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">11:30</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">喬安牧場（伯玉總店）</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-500">#必吃</span>
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-50 text-amber-600">#必買</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">品嚐在地極品酒糟牛肉麵，肉質軟嫩；飯後還可順便採購精選牛肉乾伴手禮。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">熱騰騰牛肉湯澆淋在鮮紅肉片上的瞬間是必拍畫面！門口乳牛裝置也很適合打卡。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">伯玉路二段旁設有專屬寬敞停車場。附近有台灣中油伯玉路站可補滿油箱。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 小金門 景點 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-blue-50 text-blue-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-camera text-[9px]"></i> 景點
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">下午</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">小金門（烈嶼鄉深度遊）</h3>
+                            <p class="text-xs text-fuji font-medium mt-0.5">巡禮：湖井頭戰史館 ➔ 沙溪堡 ➔ 九宮坑道</p>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-50 text-blue-500">#必拍</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">經由金門大橋跨海前往烈嶼。九宮坑道體驗海軍基地；沙溪堡眺望對岸廈門；戰史館內用望遠鏡凝視前線。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">【沙溪堡】木棧道直通海邊，黃昏時能拍到極美的步道夕陽剪影；【九宮坑道】要捕捉岩壁在水面上的倒影。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">各景點皆有免費附設停車場。九宮坑道可停九宮碼頭。島上有中油烈嶼站（西方村）。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 膩咖啡 下午茶 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-emerald-50 text-emerald-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-mug-saucer text-[9px]"></i> 食物
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">15:30</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">膩咖啡 NICAFE</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-50 text-blue-500">#必拍</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">隱身於金城鎮巷弄內的老屋咖啡廳，充滿復古物件。點一杯手沖與手作甜點，享受老宅寧靜時光。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">門口掛著低調招牌與茂密植栽，是文青風格網美照的黃金背景。室內自然微光拍甜點極其唯美。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">位於狹窄巷弄內，汽車無法駛入。請將車輛停放在金城車站附近的民生路公有停車場，再步行前往。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 喜豐樓 晚餐 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-emerald-50 text-emerald-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-utensils text-[9px]"></i> 食物
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">18:00</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">喜豐樓餐館</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-500">#必吃</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">在地老字號中餐廳，主打傳統金門特色辦桌菜。芋頭排骨、特色宴菜都是不可錯過的經典美味。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">合菜上桌時可以用「俯拍鏡頭(Flat Lay)」拍出澎湃的宴席感，色彩鮮豔非常誘人。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">周邊路幅較窄，可沿著附近路邊白線尋找車位，或者停在金城鎮外圍的空地停車場步行前來。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 水頭聚落 景點 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-blue-50 text-blue-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-camera text-[9px]"></i> 景點
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">19:30</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">水頭聚落（夜間漫步）</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-50 text-blue-500">#必拍</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">全金門保留最完善的閩南洋樓群。夜晚點燈後的「得月樓」與「金水國小」呈現出靜謐優雅的氣氛。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">開啟手機的「夜景模式」，在得月樓前方的廣場仰拍，捕捉高聳槍樓與深藍夜空的華麗對比。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">水頭聚落入口處（金水國小旁）設有免費大型公共停車場，夜間照明較弱，倒車請注意周邊矮牆。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 金城飯店 宵夜 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-emerald-50 text-emerald-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-moon text-[9px]"></i> 宵夜
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">21:30</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">金城飯店（周邊特色宵夜）</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-500">#必吃</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">回到金城鎮核心鬧區，品嚐在地熱門的鹹酥雞或碳烤，是結束充實第一天的完美收尾。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">用近焦拍攝剛出爐、帶有亮麗油光的小吃，微距視角看起來格外令人垂涎三尺。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">深夜時間金城老街兩側可暫停。附近民生路上有中油金城站（營業至22:00）。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 海福商務旅館 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-purple-50 text-purple-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-hotel text-[9px]"></i> 酒店
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">宿</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">海福商務旅館</h3>
+                            <p class="text-xs text-warmgray-600 mt-1"><i class="fa-solid fa-location-dot text-[10px] text-fuji"></i> 金門縣金城鎮民權路85號</p>
+                            <p class="text-xs text-warmgray-600 mt-1">地理位置極佳，位於金城市區，下樓即有便利商店，採買生活用品、外帶宵夜皆極為便利。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 1 Info Box -->
+            <div class="mt-4 bg-fuji-light/60 border border-fuji/10 rounded-[2rem] p-4 text-xs space-y-2">
+                <div class="flex items-center gap-2 text-fuji font-bold">
+                    <i class="fa-solid fa-shirt"></i> 👗 穿搭建議 & ☀️ 天氣提示
+                </div>
+                <p class="text-warmgray-600 leading-relaxed">
+                    今日包含海濱小金門沙溪堡與夜間聚落。日間紫外線強且海風大，建議穿著<strong>透氣防曬薄外套、寬鬆長褲、防滑休閒鞋</strong>，並配戴帽子避免吹風。夜間聚落較涼，這套穿搭剛好保暖。
+                </p>
+            </div>
+        </section>
+
+        <!-- ================= DAY 2 ================= -->
+        <section id="day2" class="day-section mb-10">
+            <div class="flex items-center gap-3 mb-4 pl-2">
+                <div class="w-10 h-10 rounded-2xl bg-fuji text-white flex flex-col items-center justify-center shadow-md">
+                    <span class="text-[10px] font-bold font-nunito uppercase tracking-tighter leading-none pt-1">DAY</span>
+                    <span class="text-base font-extrabold font-nunito leading-tight">2</span>
+                </div>
+                <div>
+                    <h2 class="text-base font-bold text-warmgray-800">06/28 (星期日) ‧ 地底震撼與古寧頭</h2>
+                    <p class="text-xs text-warmgray-600">探訪史詩級坑道與北山人文歷史</p>
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <!-- 永春廣東粥 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-emerald-50 text-emerald-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-utensils text-[9px]"></i> 食物
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">早餐</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">永春廣東粥</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-500">#必吃</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">燉煮至「見米不見水」的無米粥靡，配上極具彈性的肉丸與現炸酥脆油條，無敵滿足。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">將金門油條橫放在大碗廣東粥上，拍一張油條沾滿粥靡提起來的特寫，令人食指大動！</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">店家位於菜市場旁無法停車。建議將車輛停在「北堤路大型免費停車場」，再慢步步行約5分鐘。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 翟山坑道 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-blue-50 text-blue-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-camera text-[9px]"></i> 景點
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">上午</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">翟山坑道</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-50 text-blue-500">#必拍</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">全金門最壯麗的軍事坑道。步入其中，花崗岩壁的沉重與平靜如鏡的水面交織出神祕氛圍。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">內部光線較昏暗，利用坑道內五彩LED燈光打在水面與花崗岩交界處，拍出迷幻鏡面倒影。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">園區入口前方規劃有完善且完全免費的客車停車場。車位充足。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 喜悅小館 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-emerald-50 text-emerald-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-utensils text-[9px]"></i> 食物
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">11:30</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">喜悅小館</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-500">#必吃</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">超人氣中式家庭小館，招牌金沙豆腐、脆皮雞外酥內嫩，深得老饕喜愛。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">夾起金沙豆腐時拍一張剖面，金黃爆汁的鹹蛋黃顆粒感在鏡頭下超級吸睛。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">可先在鄰近的主要幹道旁白線停妥，再慢步過來。用餐時段建議提早入座。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 北山、古寧頭 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-blue-50 text-blue-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-camera text-[9px]"></i> 景點
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">下午</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">北山聚落 ➔ 古寧頭戰史館</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-50 text-blue-500">#必拍</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">見證彈痕累累的「北山播音牆」與「北山古洋樓」，隨後前往戰史館觀賞戰役文物。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">【北山播音牆】巨大的蜂巢狀孔洞非常有幾何感，人站在正下方背對鏡頭，能拍出極具張力的延伸構圖。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">古寧頭戰史館及播音牆兩處皆規劃有完整免費停車位。金寧鄉市區有加油站。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 百花洋樓 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-emerald-50 text-emerald-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-mug-saucer text-[9px]"></i> 大下午茶
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">15:30</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">百花洋樓喫茶</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-50 text-blue-500">#必拍</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">置身於百年出磚洋樓內，奢華的巴洛克浮雕與花磚地板完美保留，在此品盞茶非常浪漫。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">坐在二樓的拱門長廊，由室內往外拍出人物坐在拱形窗框中的光影效果，極具電影感。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">周圍為聚落保護區。請將車輛停放在聚落外圍公共廣場或安全白線處，再漫步走進去。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 記憶德海鮮餐廳 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-emerald-50 text-emerald-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-utensils text-[9px]"></i> 食物
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">18:00</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">記憶德海鮮餐廳</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-500">#必吃</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">本地人大推的隱藏版海產店，高梁嗆蟹、鮮甜石蚵炒麵，鮮度絕對爆表。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">高梁嗆蟹那飽滿的蟹膏絕對是快門殺手！拉近距離開啟人像模式拍攝，凸顯蟹膏特寫。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">店門前或周邊白線區域皆有充裕空間可供臨停。晚餐時段人潮眾多。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 夜遊後浦小鎮 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-blue-50 text-blue-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-camera text-[9px]"></i> 景點
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">19:30</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">夜遊後浦小鎮</h3>
+                            <p class="text-xs text-warmgray-600 mt-2">參加總兵署每晚19:30準時出發的免費夜間導覽，穿梭「邱良功母代步坊」、「模範街」。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">【模範街】在夜間紅燈籠高掛時最有張力。站在老街中心點用低角度往上仰拍，效果極佳。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">集合點「清金門鎮總兵署」後方與地下室即有公有收費停車場。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 大廟口熱炒 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-emerald-50 text-emerald-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-moon text-[9px]"></i> 宵夜
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">21:30</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">大廟口海鮮熱炒</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-500">#必吃</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">位於浯島城隍廟廟埕前的露天熱炒店。點幾盤炒沙蟲、炒高梁蚵仔麵線，超接地氣！</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">將燈火輝煌的古老廟宇、大紅燈籠與眼前的熱炒圓桌同時入鏡，拍出極具張力的路邊攤夜景。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">深夜廟埕周邊只能步行。建議車輛保留在總兵署停車場或北堤路停車場。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 2 Info Box -->
+            <div class="mt-4 bg-fuji-light/60 border border-fuji/10 rounded-[2rem] p-4 text-xs space-y-2">
+                <div class="flex items-center gap-2 text-fuji font-bold">
+                    <i class="fa-solid fa-shirt"></i> 👗 穿搭建議 & ☀️ 天氣提示
+                </div>
+                <p class="text-warmgray-600 leading-relaxed">
+                    今日包含濕涼的<strong>翟山坑道</strong>、戶外高曝曬的<strong>北山播音牆</strong>，與夜間徒步漫遊。強烈建議穿著<strong>吸濕排汗的亮色T恤（坑道拍照才亮眼）、防滑運動鞋、防曬草帽</strong>。
+                </p>
+            </div>
+        </section>
+
+        <!-- ================= DAY 3 ================= -->
+        <section id="day3" class="day-section mb-10">
+            <div class="flex items-center gap-3 mb-4 pl-2">
+                <div class="w-10 h-10 rounded-2xl bg-fuji text-white flex flex-col items-center justify-center shadow-md">
+                    <span class="text-[10px] font-bold font-nunito uppercase tracking-tighter leading-none pt-1">DAY</span>
+                    <span class="text-base font-extrabold font-nunito leading-tight">3</span>
+                </div>
+                <div>
+                    <h2 class="text-base font-bold text-warmgray-800">06/29 (星期一) ‧ 震撼軍事與異國風沙美</h2>
+                    <p class="text-xs text-warmgray-600">最北端眺望與金門摩洛哥風情</p>
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <!-- 金許園 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-emerald-50 text-emerald-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-utensils text-[9px]"></i> 食物
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">早餐</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">金許園</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-500">#必吃</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">超厚實且多汁的韭菜盒、金黃香酥的大餅包牛肉、現烙手工蛋餅，香氣逼人。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">用筷子輕輕將牛肉餅扒開，拍下斷面那層層分明的酥皮與呼之欲出的湯汁。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">店面門口只能短暫臨停。開車請靠路邊安全白線內側停妥，勿影響交通。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 馬山觀測站、獅山砲陣地 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-blue-50 text-blue-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-camera text-[9px]"></i> 景點
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">上午</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">馬山觀測站 ➔ 獅山砲陣地</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-50 text-blue-500">#必拍</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">【馬山】是距大陸最近的天下第一哨。隨後前往【獅山】欣賞震撼人心的整點八吋榴砲操演練。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">【獅山砲陣地】砲操表演時，提早搶佔砲台正後方中央排位！將演練砲兵部隊與巨砲同時拍下。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">兩處皆有規劃大型完全免費的遊客專用停車場。金沙鎮沙美市區內設有中油加油站。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 新天地海產店 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-emerald-50 text-emerald-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-utensils text-[9px]"></i> 食物
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">12:00</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">新天地海產店</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-500">#必吃</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">知名在地海鮮老店。高梁嗆蟹、酥炸魚片、拔絲芋頭都是必點功夫菜。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">【拔絲芋頭】剛上桌時，夾起一塊拉出細長金黃糖絲的動態瞬間，是朋友圈放閃的完美素材。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">周邊街道較為寬廣，路邊安全白線內皆可免費停靠汽車，稍微留意不要擋到出入口。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 沙美摩洛哥 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-blue-50 text-blue-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-camera text-[9px]"></i> 景點
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">下午</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">沙美摩洛哥（沙美老街）</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-50 text-blue-500">#必拍</span>
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-50 text-amber-600">#必買</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">傳統土黃色土胚頹屋呈現出北非摩洛哥古城風情。拍完照記得順路採購知名的閩式燒餅。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">土黃色頹屋在下午3點到5點的斜射日光下最美！穿著白色或深藍色服飾站在陰影下極具質感。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">請將車輛停在金沙戲院附近的「金沙鎮公所後方大型免費停車場」，再步行約2分鐘進入。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 愜意甜點工作室 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-emerald-50 text-emerald-600 text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-mug-saucer text-[9px]"></i> 食物
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">15:30</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">愜意甜點工作室</h3>
+                            <div class="flex gap-1.5 mt-1.5">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-500">#必吃</span>
+                            </div>
+                            <p class="text-xs text-warmgray-600 mt-2">坐落在閩南古厝內的甜點店！將西式甜點揉合在地高粱與金門芋頭，惬意至極。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-fuji">💡 拍照小技巧</p>
+                                <p class="text-warmgray-600 pl-4">將精緻的蛋糕托盤放在傳統木桌上，以古厝的紅磚牆作為朦朧背景，營造新舊對比美感。</p>
+                                <p class="font-medium text-amber-600 mt-1.5">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">古厝位於聚落內汽車無法駛入。請將車輛停在榮湖旁的空地停車區，再步行1分鐘走入。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- B7-8962 返程 -->
+                <div class="bg-white rounded-[2rem] p-5 card-shadow border border-warmgray-100 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 bg-fuji/10 text-fuji text-[10px] font-bold px-3 py-1 rounded-bl-xl flex items-center gap-1">
+                        <i class="fa-solid fa-plane text-[9px]"></i> 交通
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="text-xs font-bold text-fuji font-nunito bg-fuji-light px-2 py-1 rounded-lg mt-0.5">18:20</div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-sm text-warmgray-800">立榮航空 B7-8962 返程</h3>
+                            <p class="text-xs text-warmgray-600 mt-1 flex items-center gap-1">
+                                <span>KNH 金門尚義</span> <i class="fa-solid fa-arrow-right text-[10px] text-fuji"></i> <span>RMQ 台中清泉崗</span>
+                            </p>
+                            <p class="text-xs text-warmgray-600 mt-2">帶著滿滿的伴手禮（貢糖、燒餅），提早1.5小時回到機場辦理還車、託運與登機。</p>
+                            <div class="mt-3 pt-3 border-t border-dashed border-warmgray-200 text-[11px] text-warmgray-600 space-y-1">
+                                <p class="font-medium text-amber-600">🚗 停車＆加油資訊</p>
+                                <p class="text-warmgray-600 pl-4">還車前請記得在機場前最後一站（中油尚義機場站）將油箱加滿，符合滿油還車規則。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 3 Info Box -->
+            <div class="mt-4 bg-fuji-light/60 border border-fuji/10 rounded-[2rem] p-4 text-xs space-y-2">
+                <div class="flex items-center gap-2 text-fuji font-bold">
+                    <i class="fa-solid fa-shirt"></i> 👗 穿搭建議 & ☀️ 天氣提示
+                </div>
+                <p class="text-warmgray-600 leading-relaxed">
+                    今日重頭戲為<strong>沙美摩洛哥</strong>黃土古城背景。強烈推薦穿著<strong>全白連身裙、米白色或大丹寧色系服飾</strong>，對比度極高。黃昏即將搭機，建議穿著<strong>舒適好穿脫的鞋款</strong>方便機場安檢。
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Floating Accounting Button (💰 記帳) -->
+    <button onclick="toggleAccountingModal(true)" class="fixed bottom-24 right-6 w-14 h-14 bg-amber-500 hover:bg-amber-600 text-white rounded-full shadow-xl flex items-center justify-center text-xl transition-all duration-300 hover:scale-110 z-40">
+        <i class="fa-solid fa-wallet"></i>
+    </button>
+
+    <!-- Bottom Floating Sticky Navigation Bar -->
+    <div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-sm bg-white/90 backdrop-blur-xl h-16 rounded-[2rem] shadow-[0_12px_40px_rgba(59,122,174,0.18)] border border-white/40 flex items-center justify-around px-4 z-50">
+        <a href="#day1" onclick="setActive(this)" class="nav-item active-nav flex flex-col items-center justify-center text-warmgray-600 transition-all duration-300">
+            <i class="fa-solid fa-1 w-8 h-8 rounded-full flex items-center justify-center text-xs mb-0.5 font-bold font-nunito"></i>
+            <span class="text-[10px] font-bold">D1 ‧ 小金門</span>
+        </a>
+        <a href="#day2" onclick="setActive(this)" class="nav-item flex flex-col items-center justify-center text-warmgray-600 transition-all duration-300">
+            <i class="fa-solid fa-2 w-8 h-8 rounded-full flex items-center justify-center text-xs mb-0.5 font-bold font-nunito"></i>
+            <span class="text-[10px] font-bold">D2 ‧ 翟山</span>
+        </a>
+        <a href="#day3" onclick="setActive(this)" class="nav-item flex flex-col items-center justify-center text-warmgray-600 transition-all duration-300">
+            <i class="fa-solid fa-3 w-8 h-8 rounded-full flex items-center justify-center text-xs mb-0.5 font-bold font-nunito"></i>
+            <span class="text-[10px] font-bold">D3 ‧ 摩洛哥</span>
+        </a>
+    </div>
+
+    <!-- ================= ACCOUNTING MODAL ================= -->
+    <div id="accountingModal" class="fixed inset-0 bg-warmgray-800/40 backdrop-blur-sm hidden items-end justify-center z-50 p-4 transition-all duration-300">
+        <div class="bg-white w-full max-w-md rounded-[2.5rem] p-6 shadow-2xl space-y-4 max-h-[85vh] overflow-y-auto hide-scrollbar border border-warmgray-100">
+            
+            <!-- Modal Header -->
+            <div class="flex items-center justify-between border-b border-warmgray-100 pb-3">
+                <div class="flex items-center gap-2 text-fuji font-bold">
+                    <i class="fa-solid fa-calculator text-lg"></i>
+                    <h2 class="text-base">金門隨身記帳 ‧ 4人分帳</h2>
+                </div>
+                <button onclick="toggleAccountingModal(false)" class="text-warmgray-600 hover:text-warmgray-800 p-1">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <!-- Inputs -->
+            <div class="space-y-3 text-xs">
+                <div>
+                    <label class="block font-bold text-warmgray-600 mb-1">消費項目</label>
+                    <input type="text" id="billTitle" placeholder="例如：喬安牧場牛肉麵、大廟口熱炒" class="w-full bg-warmgray-50 border border-warmgray-200 rounded-xl px-3 py-2.5 focus:outline-none focus:border-fuji">
+                </div>
+                <div>
+                    <label class="block font-bold text-warmgray-600 mb-1">消費總金額 (TWD)</label>
+                    <input type="number" id="billAmount" placeholder="輸入整數金額" class="w-full bg-warmgray-50 border border-warmgray-200 rounded-xl px-3 py-2.5 focus:outline-none focus:border-fuji">
+                </div>
+                
+                <!-- Members Checkbox -->
+                <div>
+                    <label class="block font-bold text-warmgray-600 mb-1">參與分帳團員（預設全選）</label>
+                    <div class="grid grid-cols-4 gap-2 mt-1.5">
+                        <label class="flex items-center justify-center gap-1 bg-warmgray-50 border border-warmgray-200 py-2 rounded-xl cursor-pointer has-[:checked]:bg-fuji-light has-[:checked]:border-fuji font-medium">
+                            <input type="checkbox" value="Lin" checked class="member-checkbox hidden"> <span>Lin</span>
+                        </label>
+                        <label class="flex items-center justify-center gap-1 bg-warmgray-50 border border-warmgray-200 py-2 rounded-xl cursor-pointer has-[:checked]:bg-fuji-light has-[:checked]:border-fuji font-medium">
+                            <input type="checkbox" value="Wu" checked class="member-checkbox hidden"> <span>Wu</span>
+                        </label>
+                        <label class="flex items-center justify-center gap-1 bg-warmgray-50 border border-warmgray-200 py-2 rounded-xl cursor-pointer has-[:checked]:bg-fuji-light has-[:checked]:border-fuji font-medium">
+                            <input type="checkbox" value="Chen" checked class="member-checkbox hidden"> <span>Chen</span>
+                        </label>
+                        <label class="flex items-center justify-center gap-1 bg-warmgray-50 border border-warmgray-200 py-2 rounded-xl cursor-pointer has-[:checked]:bg-fuji-light has-[:checked]:border-fuji font-medium">
+                            <input type="checkbox" value="Lee" checked class="member-checkbox hidden"> <span>Lee</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button onclick="addBillRecord()" class="w-full bg-fuji hover:bg-fuji-dark text-white font-bold py-3 rounded-2xl shadow-md transition-all duration-200 text-sm mt-2">
+                    <i class="fa-solid fa-plus mr-1"></i> 新增此筆記帳
+                </button>
+            </div>
+
+            <hr class="border-warmgray-100">
+
+            <!-- Total Settlement View -->
+            <div class="bg-warmgray-50 rounded-2xl p-4 space-y-2 text-xs">
+                <div class="flex justify-between items-center mb-1">
+                    <h3 class="font-bold text-warmgray-800"><i class="fa-solid fa-wallet text-amber-500 mr-1"></i>當前累計應付總計</h3>
+                    <button onclick="copyToLine()" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-3 py-1.5 rounded-xl flex items-center gap-1 shadow-sm transition-all duration-200">
+                        <i class="fa-solid fa-copy"></i> 📋 複製到 LINE
+                    </button>
+                </div>
+                <div class="grid grid-cols-2 gap-2 text-center mt-2">
+                    <div class="bg-white p-2 rounded-xl border border-warmgray-200">
+                        <span class="text-[10px] text-warmgray-600 block">Lin 應付</span>
+                        <span class="font-bold text-fuji font-nunito" id="total-Lin">$0</span>
+                    </div>
+                    <div class="bg-white p-2 rounded-xl border border-warmgray-200">
+                        <span class="text-[10px] text-warmgray-600 block">Wu 應付</span>
+                        <span class="font-bold text-fuji font-nunito" id="total-Wu">$0</span>
+                    </div>
+                    <div class="bg-white p-2 rounded-xl border border-warmgray-200">
+                        <span class="text-[10px] text-warmgray-600 block">Chen 應付</span>
+                        <span class="font-bold text-fuji font-nunito" id="total-Chen">$0</span>
+                    </div>
+                    <div class="bg-white p-2 rounded-xl border border-warmgray-200">
+                        <span class="text-[10px] text-warmgray-600 block">Lee 應付</span>
+                        <span class="font-bold text-fuji font-nunito" id="total-Lee">$0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- History Records List -->
+            <div class="text-xs">
+                <h4 class="font-bold text-warmgray-600 mb-2">消費歷史明細</h4>
+                <div id="historyList" class="space-y-2 max-h-[18vh] overflow-y-auto pr-1">
+                    <p class="text-warmgray-600 text-center py-4 italic">暫無記帳紀錄，快去買伴手禮吧！</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Interactivity Script -->
+    <script>
+        // Tab highlight control
+        function setActive(element) {
+            document.querySelectorAll('.nav-item').forEach(item => {
+                item.classList.remove('active-nav');
+            });
+            element.classList.add('active-nav');
+        }
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const sections = document.querySelectorAll('.day-section');
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= (sectionTop - 120)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            document.querySelectorAll('.nav-item').forEach(item => {
+                item.classList.remove('active-nav');
+                if (item.getAttribute('href') === `#${current}`) {
+                    item.classList.add('add-nav', 'active-nav');
+                }
+            });
+        });
+
+        // ================= ACCOUNTING LOGIC =================
+        let billRecords = [];
+        let memberTotals = { Lin: 0, Wu: 0, Chen: 0, Lee: 0 };
+
+        function toggleAccountingModal(show) {
+            const modal = document.getElementById('accountingModal');
+            if (show) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            } else {
+                modal.classList.remove('flex');
+                modal.classList.add('hidden');
+            }
+        }
+
+        // Setup style dynamic visual updates for checkbox custom elements
+        document.querySelectorAll('.member-checkbox').forEach(cb => {
+            cb.addEventListener('change', (e) => {
+                const parent = e.target.parentElement;
+                if(e.target.checked) {
+                    parent.classList.add('bg-fuji-light', 'border-fuji');
+                } else {
+                    parent.classList.remove('bg-fuji-light', 'border-fuji');
+                }
+            });
+        });
+
+        function addBillRecord() {
+            const titleInput = document.getElementById('billTitle');
+            const amountInput = document.getElementById('billAmount');
+            
+            const title = titleInput.value.trim() || '未命名消費';
+            const amount = parseFloat(amountInput.value);
+
+            if (!amount || amount <= 0) {
+                alert('請輸入正確的消費金額唷！');
+                return;
+            }
+
+            // Get selected members
+            const selectedMembers = [];
+            document.querySelectorAll('.member-checkbox:checked').forEach(cb => {
+                selectedMembers.push(cb.value);
+            });
+
+            if (selectedMembers.length === 0) {
+                alert('至少要挑選一位團員分帳唷！');
+                return;
+            }
+
+            // Calculate split
+            const splitAmount = Math.round((amount / selectedMembers.length) * 100) / 100;
+
+            const record = {
+                id: Date.now(),
+                title: title,
+                totalAmount: amount,
+                splitAmount: splitAmount,
+                members: selectedMembers
+            };
+
+            billRecords.push(record);
+            recalculateTotals();
+            updateHistoryUI();
+
+            // Clear inputs
+            titleInput.value = '';
+            amountInput.value = '';
+        }
+
+        function recalculateTotals() {
+            memberTotals = { Lin: 0, Wu: 0, Chen: 0, Lee: 0 };
+            
+            billRecords.forEach(record => {
+                record.members.forEach(m => {
+                    memberTotals[m] += record.splitAmount;
+                });
+            });
+
+            // Update UI totals (rounded to integers for neatness)
+            for (let member in memberTotals) {
+                document.getElementById(`total-${member}`).innerText = `$${Math.round(memberTotals[member])}`;
+            }
+        }
+
+        function updateHistoryUI() {
+            const container = document.getElementById('historyList');
+            if (billRecords.length === 0) {
+                container.innerHTML = `<p class="text-warmgray-600 text-center py-4 italic">暫無記帳紀錄，快去買伴手禮吧！</p>`;
+                return;
+            }
+
+            container.innerHTML = billRecords.map(r => `
+                <div class="flex items-center justify-between bg-warmgray-100 p-2.5 rounded-xl border border-warmgray-200">
+                    <div>
+                        <p class="font-bold text-warmgray-800">${r.title}</p>
+                        <p class="text-[10px] text-warmgray-600 mt-0.5">總計 $${r.totalAmount} ➔ 由 ${r.members.join(', ')} 分帳</p>
+                    </div>
+                    <div class="text-right flex items-center gap-2">
+                        <span class="font-bold text-fuji font-nunito">每人 $${Math.round(r.splitAmount)}</span>
+                        <button onclick="deleteRecord(${r.id})" class="text-rose-500 hover:text-rose-700 p-1"><i class="fa-solid fa-trash-can"></i></button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function deleteRecord(id) {
+            billRecords = billRecords.filter(r => r.id !== id);
+            recalculateTotals();
+            updateHistoryUI();
+        }
+
+        function copyToLine() {
+            if (billRecords.length === 0) {
+                alert('目前還沒有任何記帳項目可以複製唷！');
+                return;
+            }
+
+            let text = `✨ ── 金門三日遊 結算通知 ── ✨\n\n`;
+            text += `📝 【消費明細清單】\n`;
+            billRecords.forEach((r, idx) => {
+                text += `${idx + 1}. ${r.title}：$${r.totalAmount} (每人約 $${Math.round(r.splitAmount)})\n`;
+            });
+            
+            text += `\n💰 【最終團員應付總計】\n`;
+            text += `• Lin 應付：$${Math.round(memberTotals.Lin)} 元\n`;
+            text += `• Wu 應付：$${Math.round(memberTotals.Wu)} 元\n`;
+            text += `• Chen 應付：$${Math.round(memberTotals.Chen)} 元\n`;
+            text += `• Lee 應付：$${Math.round(memberTotals.Lee)} 元\n\n`;
+            text += `辛苦記帳的人啦！大家確認無誤後再匯款或給現金唷 ✈️🥳`;
+
+            navigator.clipboard.writeText(text).then(() => {
+                alert('📋 結算文字已成功複製到剪貼簿！快去 LINE 貼給團員吧！');
+            }).catch(err => {
+                alert('複製失敗，請再試一次');
+            });
+        }
+    </script>
+</body>
+</html>
